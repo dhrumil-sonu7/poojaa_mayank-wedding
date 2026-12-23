@@ -12,7 +12,7 @@ export function normalizeCode(rawCode = '') {
 /**
  * Looks up a guest record from guests.json using a strictly lowercase key.
  * @param {string} rawCode
- * @returns {{ code: string, names: string, greeting: string } | null}
+ * @returns {{ code: string, names: string, greeting: string, isGeneral: boolean } | null}
  */
 export function lookupGuest(rawCode) {
   const code = normalizeCode(rawCode);
@@ -21,10 +21,16 @@ export function lookupGuest(rawCode) {
   const entry = guestsData[code];
   if (!entry) return null;
 
+  const isGeneral = Boolean(entry.isGeneral);
+  const names = typeof entry.names === 'string' ? entry.names : '';
+
   return {
     code,
-    names: entry.names || code,
-    greeting: entry.greeting || `Hi ${entry.names || code}, you are cordially invited!`,
+    names,
+    greeting:
+      entry.greeting ||
+      (isGeneral ? 'Warmest welcome to you!' : `Warmest welcome, ${names || code}!`),
+    isGeneral,
   };
 }
 

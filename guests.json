@@ -1,18 +1,164 @@
 {
+  "veena": {
+    "names": "Veena Foi and Family",
+    "greeting": "Warmest welcome, Veena Foi and Family!"
+  },
+  "kaushal": {
+    "names": "Kaushal and Family",
+    "greeting": "Warmest welcome, Kaushal and Family!"
+  },
+  "pamita": {
+    "names": "Pamita and Family",
+    "greeting": "Warmest welcome, Pamita and Family!"
+  },
+  "aarti": {
+    "names": "Aarti and Family",
+    "greeting": "Warmest welcome, Aarti and Family!"
+  },
+  "peena": {
+    "names": "Peena Foi and Family",
+    "greeting": "Warmest welcome, Peena Foi and Family!"
+  },
+  "shefali": {
+    "names": "Shefali and Family",
+    "greeting": "Warmest welcome, Shefali and Family!"
+  },
+  "deepak": {
+    "names": "Deepak Fua and Family",
+    "greeting": "Warmest welcome, Deepak Fua and Family!"
+  },
+  "nupur": {
+    "names": "Nupur and Family",
+    "greeting": "Warmest welcome, Nupur and Family!"
+  },
+  "piyush": {
+    "names": "Piyush Fua",
+    "greeting": "Warmest welcome, Piyush Fua!"
+  },
+  "samir": {
+    "names": "Samir Kaka and Family",
+    "greeting": "Warmest welcome, Samir Kaka and Family!"
+  },
+  "ketan": {
+    "names": "Ketan Kaka and Family",
+    "greeting": "Warmest welcome, Ketan Kaka and Family!"
+  },
+  "manda": {
+    "names": "Manda Foi",
+    "greeting": "Warmest welcome, Manda Foi!"
+  },
+  "gala": {
+    "names": "Gala Foi and Family",
+    "greeting": "Warmest welcome, Gala Foi and Family!"
+  },
+  "ami": {
+    "names": "Ami Foi and Family",
+    "greeting": "Warmest welcome, Ami Foi and Family!"
+  },
+  "bhuri": {
+    "names": "Bhuri Foi and Family",
+    "greeting": "Warmest welcome, Bhuri Foi and Family!"
+  },
+  "nutan": {
+    "names": "Nutan Foi and Family",
+    "greeting": "Warmest welcome, Nutan Foi and Family!"
+  },
+  "prabhakar": {
+    "names": "Prabhakar Fua and Family",
+    "greeting": "Warmest welcome, Prabhakar Fua and Family!"
+  },
+  "saroj": {
+    "names": "Saroj Mami and Family",
+    "greeting": "Warmest welcome, Saroj Mami and Family!"
+  },
+  "vishal": {
+    "names": "Vishal and Family",
+    "greeting": "Warmest welcome, Vishal and Family!"
+  },
+  "manisha": {
+    "names": "Manisha and Family",
+    "greeting": "Warmest welcome, Manisha and Family!"
+  },
+  "naina": {
+    "names": "Naina Masi and Family",
+    "greeting": "Warmest welcome, Naina Masi and Family!"
+  },
+  "vinod": {
+    "names": "Vinod Masi and Family",
+    "greeting": "Warmest welcome, Vinod Masi and Family!"
+  },
+  "mayur": {
+    "names": "Mayur and Family",
+    "greeting": "Warmest welcome, Mayur and Family!"
+  },
+  "monal": {
+    "names": "Monal and Family",
+    "greeting": "Warmest welcome, Monal and Family!"
+  },
+  "himanshu": {
+    "names": "Himanshu and Family",
+    "greeting": "Warmest welcome, Himanshu and Family!"
+  },
+  "rita": {
+    "names": "Rita and Family",
+    "greeting": "Warmest welcome, Rita and Family!"
+  },
+  "jayesh": {
+    "names": "Jayesh and Family",
+    "greeting": "Warmest welcome, Jayesh and Family!"
+  },
+  "sarika": {
+    "names": "Sarika and Family",
+    "greeting": "Warmest welcome, Sarika and Family!"
+  },
+  "nipa": {
+    "names": "Nipa and Family",
+    "greeting": "Warmest welcome, Nipa and Family!"
+  },
+  "parinda": {
+    "names": "Parinda and Family",
+    "greeting": "Warmest welcome, Parinda and Family!"
+  },
+  "ketul": {
+    "names": "Ketul and Family",
+    "greeting": "Warmest welcome, Ketul and Family!"
+  },
+  "bharatkaka": {
+    "names": "Bharat Kaka and Family",
+    "greeting": "Warmest welcome, Bharat Kaka and Family!"
+  },
+  "parag": {
+    "names": "Parag and Family",
+    "greeting": "Warmest welcome, Parag and Family!"
+  },
+  "kinjal": {
+    "names": "Kinjal and Family",
+    "greeting": "Warmest welcome, Kinjal and Family!"
+  },
+  "nancy": {
+    "names": "Nancy and Family",
+    "greeting": "Warmest welcome, Nancy and Family!"
+  },
+  "hiral": {
+    "names": "Vishal and Family",
+    "greeting": "Warmest welcome, Vishal and Family!"
+  },
+  "shaily": {
+    "names": "Shaily & Shivam",
+    "greeting": "Warmest welcome, Shaily & Shivam!"
+  },
+  "shivam": {
+    "names": "Shaily & Shivam",
+    "greeting": "Warmest welcome, Shaily & Shivam!"
+  },
   "dhrumil": {
-    "names": "Dhrumil",
-    "greeting": "Hi Dhrumil, you are cordially invited!"
+    "names": "",
+    "greeting": "Warmest welcome to you!",
+    "isGeneral": true
   },
-  "unnati": {
-    "names": "Unnati & [Husband's Name]",
-    "greeting": "Hi Unnati & [Husband's Name], you are cordially invited!"
-  },
-  "somani": {
-    "names": "Somani Family",
-    "greeting": "Warmest greetings Somani Family, you are cordially invited!"
-  },
-  "chokshi": {
-    "names": "Chokshi Family",
-    "greeting": "Warmest greetings Chokshi Family, you are cordially invited!"
+  "pooja": {
+    "names": "",
+    "greeting": "Warmest welcome to you!",
+    "isGeneral": true
   }
 }

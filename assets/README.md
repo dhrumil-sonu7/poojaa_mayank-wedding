@@ -15,7 +15,8 @@ Edit `guests.json` in the project root.
 - `assets/videos/bride&groom_namaste.mp4` — Played with transparent exterior background in the Curtain Reveal overlay.
 - **Per-Day Event Videos** (drop these filenames in `assets/videos/` and they automatically activate inside each day's card):
   - `day1-mehendi.mp4` (or `.webm` / `.mov`) — Day 1: Mehendi & Vivah Khel
-  - `day2-haldi.mp4` (or `.webm` / `.mov`) — Day 2: Manglik Prasang & Haldi Carnival
+  - `day2-rituals.mp4` (or `.webm` / `.mov`) — Day 2: Manglik Prasang (Sacred Rituals)
+  - `day2-haldi.mp4` (or `.webm` / `.mov`) — Day 2: Haldi Carnival & Dinner
   - `day3-wedding.mp4` (or `.webm` / `.mov`) — Day 3: Shubh Vivah & Hast Melap
   - `day4-reception.mp4` (or `.webm` / `.mov`) — Day 4: Wedding Reception
 - **Background Music (`assets/audio/`)**:
@@ -26,7 +27,7 @@ Edit `guests.json` in the project root.
 - `favicon.png` (or `.jpg`, `.jpeg`, `.webp`, `.svg`, `.ico`) — Custom browser tab icon (auto-detected; defaults to `sathiya.svg` until uploaded).
 - `ganesha-idol.jpg` — Left Sacred Header idol (`|| Shree Ganeshay Namah ||`)
 - `sathiya.svg` — Center Sacred Header animated Sathiya
-- `shreenathji-idol.jpg` — Right Sacred Header idol (`||Shreenathji Prasannostu ||`)
+- `shreenathji-idol.jpg` — Right Sacred Header idol (`|| Shreenathji Prasannostu ||`)
 
 ## 5. Collecting Guest Blessings (Typed, Audio & Video)
 - Guest submissions from the **Blessings** section (`POST /api/blessings`) are saved automatically in `collected-blessings/blessings.json` and `collected-blessings/media/`.

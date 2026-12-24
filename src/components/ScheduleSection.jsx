@@ -30,7 +30,8 @@ const uploadedVideos = import.meta.glob('../../assets/videos/*.{mp4,webm,mov}', 
 function resolveDayVideo(dayId) {
   const matchMap = {
     'day-1': ['day1-mehendi', 'day1_mehendi', 'day1', 'mehendi', 'mehndi'],
-    'day-2': ['day2-haldi', 'day2_haldi', 'day2', 'haldi'],
+    'day-2': ['day2-rituals', 'day2_rituals', 'day2-manglik', 'day2_manglik', 'manglik', 'rituals'],
+    'day-2-haldi': ['day2-haldi', 'day2_haldi', 'haldi'],
     'day-3': ['day3-wedding', 'day3_wedding', 'day3', 'wedding', 'shubh-vivah'],
     'day-4': ['day4-reception', 'day4_reception', 'day4', 'reception'],
   };
@@ -65,10 +66,22 @@ const DAY_THEMES = {
     accentIconBg: 'bg-[#B45309]/10 text-[#9A3412] border-[#D97706]/45',
     timePill: 'bg-[#9A3412] text-[#FAF4E8]',
     primaryBtn: 'bg-[#9A3412] hover:bg-[#B45309] border-[#9A3412]',
-    chapterLabel: 'Chapter II · Sacred Rituals & Haldi',
-    videoFileHint: 'day2-haldi.mp4',
-    videoTitle: 'Haldi Carnival & Manglik Highlight Reel',
+    chapterLabel: 'Chapter II · Sacred Rituals',
+    videoFileHint: 'day2-rituals.mp4',
+    videoTitle: 'Manglik Prasang & Sacred Rituals Highlight Reel',
     videoBg: 'from-[#8C3906] via-[#B45309] to-[#6D2B04]',
+  },
+  'day-2-haldi': {
+    headerBg: 'from-[#784A04] via-[#9C6506] to-[#6B4003]',
+    badgeClass: 'bg-[#A16207]/12 text-[#784A04] border-[#CA8A04]/50',
+    cardSurface: 'bg-[#FFFDF8] bg-card-silk',
+    accentIconBg: 'bg-[#A16207]/12 text-[#784A04] border-[#CA8A04]/50',
+    timePill: 'bg-[#784A04] text-[#FAF4E8]',
+    primaryBtn: 'bg-[#784A04] hover:bg-[#9C6506] border-[#784A04]',
+    chapterLabel: 'Chapter II · Haldi Carnival',
+    videoFileHint: 'day2-haldi.mp4',
+    videoTitle: 'Haldi Carnival Highlight Reel',
+    videoBg: 'from-[#6B4003] via-[#9C6506] to-[#4D2E02]',
   },
   'day-3': {
     headerBg: 'from-[#4A0D18] via-[#7A162A] to-[#3B0812]',
@@ -347,7 +360,7 @@ function ScrollDayCard({ day, index, openCalMenuId, setOpenCalMenuId, downloaded
                 </div>
                 <div>
                   <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#9E7322]">
-                    {tSchedule.venueLabel} · {tSchedule.dayLabelPrefix} {index + 1}
+                    {tSchedule.venueLabel} · {locDay?.dayLabel || day.dayLabel}
                   </p>
                   <p className="font-serif-royal text-xl font-bold text-[#2B1116]">
                     {locDay?.venueName || day.venueName}
@@ -384,7 +397,7 @@ function ScrollDayCard({ day, index, openCalMenuId, setOpenCalMenuId, downloaded
                     ) : (
                       <>
                         <CalendarPlus className="w-4 h-4 text-[#9E7322]" aria-hidden="true" />
-                        <span>{tSchedule.addToCalendar(locDay?.dayLabel || day.dayLabel)}</span>
+                        <span>{tSchedule.addToCalendar(locDay?.calendarLabel || locDay?.dayLabel || day.dayLabel)}</span>
                       </>
                     )}
                   </button>
@@ -453,15 +466,16 @@ export default function ScheduleSection() {
       (entries) => {
         for (const entry of entries) {
           if (entry.isIntersecting) {
-            setActiveStep(entry.target.id);
+            setActiveStep(entry.target.id === 'day-2-haldi' ? 'day-2' : entry.target.id);
           }
         }
       },
       { rootMargin: '-35% 0px -45% 0px', threshold: 0.05 },
     );
 
-    for (const step of JOURNEY_STEPS) {
-      const el = document.getElementById(step.id);
+    const observedIds = [...JOURNEY_STEPS.map((s) => s.id), 'day-2-haldi'];
+    for (const id of observedIds) {
+      const el = document.getElementById(id);
       if (el) observer.observe(el);
     }
 
@@ -537,7 +551,7 @@ export default function ScheduleSection() {
           <GoldDivider className="mt-4" />
         </motion.div>
 
-        {/* Scroll Journey: Day 1 -> Connector -> Day 2 -> Connector -> Day 3 -> Connector -> Day 4 -> Connector (to Blessings) */}
+        {/* Scroll Journey: Day 1 -> Day 2 Rituals -> Day 2 Haldi Carnival -> Day 3 -> Day 4 -> Blessings */}
         <div>
           {WEDDING_DAYS.map((day, idx) => (
             <React.Fragment key={day.id}>
@@ -551,10 +565,11 @@ export default function ScheduleSection() {
                 tSchedule={t.schedule}
               />
 
-              {idx === 0 && <ScrollJourneyConnector label={t.schedule.connectors.toDay2} />}
-              {idx === 1 && <ScrollJourneyConnector label={t.schedule.connectors.toDay3} />}
-              {idx === 2 && <ScrollJourneyConnector label={t.schedule.connectors.toDay4} />}
-              {idx === 3 && <ScrollJourneyConnector label={t.schedule.connectors.toBlessings} />}
+              {day.id === 'day-1' && <ScrollJourneyConnector label={t.schedule.connectors.toDay2} />}
+              {day.id === 'day-2' && <ScrollJourneyConnector label={t.schedule.connectors.toHaldi} />}
+              {day.id === 'day-2-haldi' && <ScrollJourneyConnector label={t.schedule.connectors.toDay3} />}
+              {day.id === 'day-3' && <ScrollJourneyConnector label={t.schedule.connectors.toDay4} />}
+              {day.id === 'day-4' && <ScrollJourneyConnector label={t.schedule.connectors.toBlessings} />}
             </React.Fragment>
           ))}
         </div>
